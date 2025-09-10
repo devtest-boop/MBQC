@@ -1,0 +1,72 @@
+[[package]]
+name = "numpy"
+version = "1.22.2"
+description = "NumPy is the fundamental package for array computing with Python."
+category = "main"
+optional = false
+python-versions = ">=3.8"
+
+[[package]]
+name = "stim"
+version = "1.8.0"
+description = "A fast quantum stabilizer circuit simulator."
+category = "main"
+optional = false
+python-versions = ">=3.6.0"
+
+[package.dependencies]
+numpy = "*"
+
+[metadata]
+lock-version = "1.1"
+python-versions = "^3.8"
+content-hash = "af6a16cd1527042d34c95224ba5ccc442d307122df8f32161ec2ba914dbca3a2"
+
+[metadata.files]
+numpy = [
+    {file = "numpy-1.22.2-cp310-cp310-macosx_10_14_x86_64.whl", hash = "sha256:515a8b6edbb904594685da6e176ac9fbea8f73a5ebae947281de6613e27f1956"},
+    {file = "numpy-1.22.2-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:76a4f9bce0278becc2da7da3b8ef854bed41a991f4226911a24a9711baad672c"},
+    {file = "numpy-1.22.2-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:168259b1b184aa83a514f307352c25c56af111c269ffc109d9704e81f72e764b"},
+    {file = "numpy-1.22.2-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:3556c5550de40027d3121ebbb170f61bbe19eb639c7ad0c7b482cd9b560cd23b"},
+    {file = "numpy-1.22.2-cp310-cp310-win_amd64.whl", hash = "sha256:aafa46b5a39a27aca566198d3312fb3bde95ce9677085efd02c86f7ef6be4ec7"},
+    {file = "numpy-1.22.2-cp38-cp38-macosx_10_14_x86_64.whl", hash = "sha256:55535c7c2f61e2b2fc817c5cbe1af7cb907c7f011e46ae0a52caa4be1f19afe2"},
+    {file = "numpy-1.22.2-cp38-cp38-macosx_11_0_arm64.whl", hash = "sha256:60cb8e5933193a3cc2912ee29ca331e9c15b2da034f76159b7abc520b3d1233a"},
+    {file = "numpy-1.22.2-cp38-cp38-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:0b536b6840e84c1c6a410f3a5aa727821e6108f3454d81a5cd5900999ef04f89"},
+    {file = "numpy-1.22.2-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:2638389562bda1635b564490d76713695ff497242a83d9b684d27bb4a6cc9d7a"},
+    {file = "numpy-1.22.2-cp38-cp38-win32.whl", hash = "sha256:6767ad399e9327bfdbaa40871be4254d1995f4a3ca3806127f10cec778bd9896"},
+    {file = "numpy-1.22.2-cp38-cp38-win_amd64.whl", hash = "sha256:03ae5850619abb34a879d5f2d4bb4dcd025d6d8fb72f5e461dae84edccfe129f"},
+    {file = "numpy-1.22.2-cp39-cp39-macosx_10_14_x86_64.whl", hash = "sha256:d76a26c5118c4d96e264acc9e3242d72e1a2b92e739807b3b69d8d47684b6677"},
+    {file = "numpy-1.22.2-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:15efb7b93806d438e3bc590ca8ef2f953b0ce4f86f337ef4559d31ec6cf9d7dd"},
+    {file = "numpy-1.22.2-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:badca914580eb46385e7f7e4e426fea6de0a37b9e06bec252e481ae7ec287082"},
+    {file = "numpy-1.22.2-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:94dd11d9f13ea1be17bac39c1942f527cbf7065f94953cf62dfe805653da2f8f"},
+    {file = "numpy-1.22.2-cp39-cp39-win32.whl", hash = "sha256:8cf33634b60c9cef346663a222d9841d3bbbc0a2f00221d6bcfd0d993d5543f6"},
+    {file = "numpy-1.22.2-cp39-cp39-win_amd64.whl", hash = "sha256:59153979d60f5bfe9e4c00e401e24dfe0469ef8da6d68247439d3278f30a180f"},
+    {file = "numpy-1.22.2-pp38-pypy38_pp73-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:4a176959b6e7e00b5a0d6f549a479f869829bfd8150282c590deee6d099bbb6e"},
+    {file = "numpy-1.22.2.zip", hash = "sha256:076aee5a3763d41da6bef9565fdf3cb987606f567cd8b104aded2b38b7b47abf"},
+]
+stim = [
+    {file = "stim-1.8.0-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:c3e2dbf5efe27879b7ae359b68baa0b171f2927e6e9bb7bb7abe87401265a034"},
+    {file = "stim-1.8.0-cp310-cp310-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:556a7f1da16c88dd321d1dacea6af9f48746da54427472c71af4ee6cc9c3d524"},
+    {file = "stim-1.8.0-cp310-cp310-win_amd64.whl", hash = "sha256:97af1409c23b50f1a818c0034acf027fe47cf4e5479ae03e2c7a15770b8faf9e"},
+    {file = "stim-1.8.0-cp36-cp36m-macosx_10_9_x86_64.whl", hash = "sha256:60d71d3c14da09b57a59b3c4df9c513822525b64ab000f7de4a79e14f0e62a2d"},
+    {file = "stim-1.8.0-cp36-cp36m-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:e34d090573f2edfd8c6b21e048c8497bdde75472241153b2efd11990291b1315"},
+    {file = "stim-1.8.0-cp36-cp36m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:e27180f9aa2979acb4bdf457ca7610886aed97a29b0a6479f7bbbf43cd3f2622"},
+    {file = "stim-1.8.0-cp36-cp36m-win32.whl", hash = "sha256:d39b42fdb8b08d3560fa5996f84ea2902d8fcddc302f7993f8ce1ff5ade57224"},
+    {file = "stim-1.8.0-cp36-cp36m-win_amd64.whl", hash = "sha256:a0b4fa85e966e29185962583b4816ea0b0af77039a9e366f0e01d70f97ce43e7"},
+    {file = "stim-1.8.0-cp37-cp37m-macosx_10_9_x86_64.whl", hash = "sha256:7b249515402542281445dfad9db692384c83adb31850e34673cbcbe21cf6bda6"},
+    {file = "stim-1.8.0-cp37-cp37m-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:bc5c756e7cfa7c5ea1b382a5a35a7dd4823b94a9bdc7b89fb08a611655bb34cb"},
+    {file = "stim-1.8.0-cp37-cp37m-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:41f3112cb945f063299c067fe234a2337b2b579afebff59c13615bdf7edc2279"},
+    {file = "stim-1.8.0-cp37-cp37m-win32.whl", hash = "sha256:ad06755784e03caaa313971e379eaca2d77370a21c0e25fd85c47cf89170010c"},
+    {file = "stim-1.8.0-cp37-cp37m-win_amd64.whl", hash = "sha256:bdf1ee20e4d713d69bbb037142139b983592333852f3f817af7be2c17010e86d"},
+    {file = "stim-1.8.0-cp38-cp38-macosx_10_9_x86_64.whl", hash = "sha256:6f83238346dcdcb24dcc33788383293a504fc5f1bcd5b0e48efe58b58ad86cd5"},
+    {file = "stim-1.8.0-cp38-cp38-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:3c6af800a984fb6efb20175cc48e351dd670715a9583d1353b855dd7e3899012"},
+    {file = "stim-1.8.0-cp38-cp38-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:4bba95c78ef18c5afb380bb82bf52dbdc538bd849b772de359c5e501754eb133"},
+    {file = "stim-1.8.0-cp38-cp38-win32.whl", hash = "sha256:5da2fe5f059c1a00013d20c715bdd83242962d5a49d0c8dab2c17eab80da5e80"},
+    {file = "stim-1.8.0-cp38-cp38-win_amd64.whl", hash = "sha256:40b40e9df73a9644045e433eddeeec7ee397872ee39a1ac8ccf3146498d2f00f"},
+    {file = "stim-1.8.0-cp39-cp39-macosx_10_9_x86_64.whl", hash = "sha256:5bce745b4fc6a5b14efc668e67223fff5cee641a41aa3a5e1c95d6c45a515979"},
+    {file = "stim-1.8.0-cp39-cp39-manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:a094daea9e519de58d5dc21b56faa0e7e029abd8bfb8662c8adf23ba31d05c84"},
+    {file = "stim-1.8.0-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:8f0101f9226deaba9b4046301401de76adb5b55955f08c3a7a698d489bc2bd32"},
+    {file = "stim-1.8.0-cp39-cp39-win32.whl", hash = "sha256:6c68c227467dce8b9d0c76619a3b3d04c65b58230c21058f400c442f359131df"},
+    {file = "stim-1.8.0-cp39-cp39-win_amd64.whl", hash = "sha256:7ca170043ba579ea0d4c27f6e2104abe67f05baf9cb2a031d7ede7e09badcd08"},
+    {file = "stim-1.8.0.tar.gz", hash = "sha256:09105be8317ae28b7dce1f68fca5f0dff7c8243c25ae2dcaebcada28dadddb6f"},
+]
